@@ -9,3 +9,5 @@
 /_freeze/
 /_stuff/
 
+
+**/*.quarto_ipynb

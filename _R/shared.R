@@ -288,7 +288,7 @@ get_folder_one_above_root <- function(ext_folder){
 
 
 
-# TIL how to take a DF (or other object) name and use in a column. eg for bind_rows.
+# TILr how to take a DF (or other object) name and use in a column. eg for bind_rows.
 # deparse(substitute(.)) isn't pipable afaict... but it is if you put it in a function
 # NB object has to already exist! and may not work as expected if you use sthg like as_tibble before it
 

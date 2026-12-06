@@ -89,7 +89,7 @@ ORDER BY ?person ?date
 
 ```{r}
 ## fill in the gaps so every woman has at least one row per date type, empty if they didn't have a date
-# TIL tidyr::complete() YOU CAN USE NESTING MORE THAN ONCE
+# tidyr::complete() YOU CAN USE NESTING MORE THAN ONCE
 bn_women_main_dates_completed <-
 bn_women_list |>
   select(bn_id, personLabel, person) |>

@@ -1095,11 +1095,13 @@ I think there might be interesting gendered differences in choices of journals (
 journal_abbrevs <- c(
     "Transactions"="Tr", "Journal"="J", "Proceedings"="Pr", "Magazine"="Mag",
     "Cumberland and Westmorland"="Cumb & West",
+    "Gloucestershire"="Glos", 
     "Antiquarian"="Antiq", "Archaeological|Archaeology"="Arch", "Natural"="Nat", "History|Historical"="Hist", "Architectural"="Archt",
     "Society"="Soc", "Association"="Ass",
     "of the "="of ",  "hire\\b"="", "\\band\\b"="&")
 
 ads_women_titles_details |>
+  mutate(journal_std_grp = str_remove_all(journal_std_grp, "\\b(the|of)\\b ")) |>
   distinct(ads_record_id, journal_std_grp) |>
   count(journal_std_grp, sort = T) |>
   filter(n>=15) |>

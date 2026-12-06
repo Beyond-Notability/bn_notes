@@ -361,7 +361,8 @@ bn_women_dates_ppa |>
   mutate(prop_valueLabel = fct_rev(fct_relevel(prop_valueLabel, "Honorary Secretary", "Local Secretary", "Secretary", "Academic", "Lecturer", "Lecturer (freelance)", "Lecturer (Extension)"))) |>
   ggplot(aes(x=year, y=prop_valueLabel, colour=date_prop_label_std)) +
   ggbeeswarm::geom_beeswarm(size=0.4,  method = "swarm", cex = 0.8, corral = "wrap", corral.width = 0.9) + #, cex=0.8
-  scale_colour_tableau() +
+  #scale_colour_tableau() +
+  scale_colour_manual(values = c(  '#004488', '#DDAA33')) +
   #scale_x_discrete(expand=expansion(add=c(0.5,0.5))) +
   theme(legend.position = "bottom") +
   guides(colour = guide_legend(override.aes = list(size=1))) +

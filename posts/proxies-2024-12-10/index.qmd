@@ -49,7 +49,7 @@ source(here::here("_R/std_queries.R"))
 
 ```{r proxy-functions}
 ## functionify join to other data
-# TIL how to use arg as varname in function: mutate(!! varname := sqrt(a)) https://stackoverflow.com/a/69276257/7281022
+# TILr how to use arg as varname in function: mutate(!! varname := sqrt(a)) https://stackoverflow.com/a/69276257/7281022
 
 # x will need to be quoted 
 # but what are you going to do about dates?
